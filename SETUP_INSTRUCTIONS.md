@@ -40,8 +40,8 @@ git commit -m "Initial commit: Add UUIDArray type with full PostgreSQL support
 - Include helper methods (Contains, Len, IsEmpty, etc.)
 - Add documentation, examples, and CI/CD workflow"
 
-# Adicionar o remote (substitua YOUR_USERNAME pelo seu username)
-git remote add origin https://github.com/YOUR_USERNAME/go-postgres-types.git
+# Adicionar o remote (substitua nex-prospect pelo seu username)
+git remote add origin https://github.com/nex-prospect/go-postgres-types.git
 
 # Fazer push
 git branch -M main
@@ -54,22 +54,22 @@ Após criar o repositório, você precisará atualizar algumas referências:
 
 #### 3.1 No README.md
 
-Substitua `YOUR_USERNAME` pelo seu username do GitHub:
+Substitua `nex-prospect` pelo seu username do GitHub:
 
 ```bash
-sed -i 's/YOUR_USERNAME/seu-username/g' README.md
+sed -i 's/nex-prospect/seu-username/g' README.md
 ```
 
 #### 3.2 No go.mod
 
 ```bash
-sed -i 's/YOUR_USERNAME/seu-username/g' go.mod
+sed -i 's/nex-prospect/seu-username/g' go.mod
 ```
 
 #### 3.3 No exemplo (_examples/gorm_example.go)
 
 ```bash
-sed -i 's/YOUR_USERNAME/seu-username/g' _examples/gorm_example.go
+sed -i 's/nex-prospect/seu-username/g' _examples/gorm_example.go
 ```
 
 Depois, faça commit das mudanças:
@@ -107,17 +107,17 @@ Depois de fazer upload, você pode usar nos seus microserviços:
 ```bash
 # No core-service
 cd /home/is_me/go/src/github.com/nex-prospect/core-service
-go get github.com/YOUR_USERNAME/go-postgres-types
+go get github.com/nex-prospect/go-postgres-types
 
 # No message-service
 cd /home/is_me/go/src/github.com/nex-prospect/message-service
-go get github.com/YOUR_USERNAME/go-postgres-types
+go get github.com/nex-prospect/go-postgres-types
 ```
 
 Então, atualize os imports:
 
 ```go
-import "github.com/YOUR_USERNAME/go-postgres-types/postgres"
+import "github.com/nex-prospect/go-postgres-types/postgres"
 
 type ConversationListItem struct {
     LeadTagIDs postgres.UUIDArray `json:"lead_tag_ids,omitempty"`

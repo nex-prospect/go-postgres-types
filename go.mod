@@ -1,4 +1,4 @@
-module github.com/YOUR_USERNAME/go-postgres-types
+module github.com/nex-prospect/go-postgres-types
 
 go 1.23
 

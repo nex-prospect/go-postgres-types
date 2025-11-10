@@ -1,7 +1,7 @@
 # Go PostgreSQL Types
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/YOUR_USERNAME/go-postgres-types.svg)](https://pkg.go.dev/github.com/YOUR_USERNAME/go-postgres-types)
-[![Go Report Card](https://goreportcard.com/badge/github.com/YOUR_USERNAME/go-postgres-types)](https://goreportcard.com/report/github.com/YOUR_USERNAME/go-postgres-types)
+[![Go Reference](https://pkg.go.dev/badge/github.com/nex-prospect/go-postgres-types.svg)](https://pkg.go.dev/github.com/nex-prospect/go-postgres-types)
+[![Go Report Card](https://goreportcard.com/badge/github.com/nex-prospect/go-postgres-types)](https://goreportcard.com/report/github.com/nex-prospect/go-postgres-types)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 Custom Go types for seamless PostgreSQL array handling with GORM and database/sql.
@@ -18,7 +18,7 @@ Custom Go types for seamless PostgreSQL array handling with GORM and database/sq
 ## 📦 Installation
 
 ```bash
-go get github.com/YOUR_USERNAME/go-postgres-types
+go get github.com/nex-prospect/go-postgres-types
 ```
 
 ## 🎯 The Problem
@@ -36,7 +36,7 @@ This happens because PostgreSQL returns arrays in the format `{uuid1,uuid2,uuid3
 Use `postgres.UUIDArray` instead:
 
 ```go
-import "github.com/YOUR_USERNAME/go-postgres-types/postgres"
+import "github.com/nex-prospect/go-postgres-types/postgres"
 
 type Conversation struct {
     LeadID     uuid.UUID         `json:"lead_id"`
@@ -52,7 +52,7 @@ type Conversation struct {
 package main
 
 import (
-    "github.com/YOUR_USERNAME/go-postgres-types/postgres"
+    "github.com/nex-prospect/go-postgres-types/postgres"
     "github.com/google/uuid"
     "gorm.io/gorm"
 )
@@ -247,8 +247,8 @@ Created while solving real-world problems in microservice architectures at [Nex 
 
 ## 📧 Contact
 
-- **Issues**: [GitHub Issues](https://github.com/YOUR_USERNAME/go-postgres-types/issues)
-- **Pull Requests**: [GitHub PRs](https://github.com/YOUR_USERNAME/go-postgres-types/pulls)
+- **Issues**: [GitHub Issues](https://github.com/nex-prospect/go-postgres-types/issues)
+- **Pull Requests**: [GitHub PRs](https://github.com/nex-prospect/go-postgres-types/pulls)
 
 ---
 

@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"log"
 
-	"github.com/YOUR_USERNAME/go-postgres-types/postgres"
+	"github.com/nex-prospect/go-postgres-types/postgres"
 	"github.com/google/uuid"
 	"gorm.io/driver/postgres"
 	"gorm.io/gorm"
